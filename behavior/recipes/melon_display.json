@@ -1,0 +1,31 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:melon_display_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:display_crate"
+      },
+      {
+        "item" : "minecraft:melon_block"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:melon_display"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:display_crate"
+      },
+      {
+        "item" : "minecraft:melon_block"
+      }
+    ]
+  }
+}

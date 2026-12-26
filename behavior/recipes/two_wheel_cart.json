@@ -1,0 +1,42 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:two_wheel_cart_recipe"
+    },
+    "key" : {
+      "I" : {
+        "item" : "minecraft:iron_nugget"
+      },
+      "P" : {
+        "tag" : "minecraft:planks"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      }
+    },
+    "pattern" : [
+      "SPS",
+      "PPP",
+      "I S"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:two_wheel_cart"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:iron_nugget"
+      },
+      {
+        "tag" : "minecraft:planks"
+      },
+      {
+        "item" : "minecraft:stick"
+      }
+    ]
+  }
+}

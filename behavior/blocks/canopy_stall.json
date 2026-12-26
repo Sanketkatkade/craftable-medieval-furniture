@@ -1,0 +1,2083 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:block" : {
+    "components" : {
+      "medieval_furniture:furniture" : {
+        "columns" : 6,
+        "dyeable" : true,
+        "front" : "north",
+        "parts" : [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            3,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            -1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            3,
+            3,
+            -1
+          ],
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            4,
+            3,
+            -1
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            3,
+            2
+          ],
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            4
+          ]
+        ]
+      },
+      "minecraft:collision_box" : {
+        "origin" : [
+          -2.7676,
+          0,
+          -8
+        ],
+        "size" : [
+          4,
+          16,
+          2.5018
+        ]
+      },
+      "minecraft:destructible_by_explosion" : false,
+      "minecraft:destructible_by_mining" : {
+        "seconds_to_destroy" : 1.5
+      },
+      "minecraft:destruction_particles" : {
+        "texture" : "medieval_furniture_crumbs_wood"
+      },
+      "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_0",
+      "minecraft:light_dampening" : 0,
+      "minecraft:map_color" : "#8F6237",
+      "minecraft:material_instances" : {
+        "*" : {
+          "ambient_occlusion" : 0,
+          "render_method" : "alpha_test_single_sided",
+          "texture" : "medieval_furniture_furniture"
+        },
+        "cloth" : {
+          "ambient_occlusion" : 0,
+          "render_method" : "alpha_test_single_sided",
+          "texture" : "medieval_furniture_cloth_white"
+        }
+      },
+      "minecraft:movable" : {
+        "movement_type" : "immovable"
+      },
+      "minecraft:selection_box" : {
+        "origin" : [
+          -2.7676,
+          0,
+          -8
+        ],
+        "size" : [
+          4,
+          16,
+          2.5018
+        ]
+      }
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:canopy_stall",
+      "menu_category" : {
+        "category" : "none"
+      },
+      "states" : {
+        "medieval_furniture:color" : [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "medieval_furniture:part" : [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "medieval_furniture:row" : [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "traits" : {
+        "minecraft:placement_direction" : {
+          "enabled_states" : [
+            "minecraft:cardinal_direction"
+          ],
+          "y_rotation_offset" : 180
+        }
+      }
+    },
+    "permutations" : [
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'north'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              90,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'west'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              180,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'south'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              -90,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'east'"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_1",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 0"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_2",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 0"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_3",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 0"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_4",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 0"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_5",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 0"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_6",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_7",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              0.0018
+            ],
+            "size" : [
+              4,
+              4,
+              7.9982
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_8",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              0.0018
+            ],
+            "size" : [
+              4,
+              4,
+              7.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              0.0018
+            ],
+            "size" : [
+              3.2324,
+              4,
+              7.9982
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_9",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              0.0018
+            ],
+            "size" : [
+              3.2324,
+              4,
+              7.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_10",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_11",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_12",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_13",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_14",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_15",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_16",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_17",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_18",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_19",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              8.0018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_20",
+          "minecraft:selection_box" : {
+            "origin" : [
+              3.2324,
+              12,
+              -8
+            ],
+            "size" : [
+              4,
+              4,
+              8.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              8.0018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_21",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              12,
+              -8
+            ],
+            "size" : [
+              3.2324,
+              4,
+              8.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_22",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_23",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              16,
+              2.5018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              2.5018
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_24",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -4.5922
+            ],
+            "size" : [
+              16,
+              8.4301,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              2.5018
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_25",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -4.5922
+            ],
+            "size" : [
+              16,
+              8.4301,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              2.5018
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_26",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -4.5922
+            ],
+            "size" : [
+              16,
+              8.4301,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              2.5018
+            ],
+            "size" : [
+              7.2324,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_27",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -4.5922
+            ],
+            "size" : [
+              15.5913,
+              8.4301,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -0.7676,
+              0,
+              2.5018
+            ],
+            "size" : [
+              8.7676,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_28",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -4.5922
+            ],
+            "size" : [
+              15.5913,
+              8.4301,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_29",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              14.9991,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_30",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_31",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              8,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_32",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4293,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              4,
+              8,
+              2.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_33",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4285,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_34",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              14.9991,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_35",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_36",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_37",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4293,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_38",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4285,
+              16
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_39",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -7.9982
+            ],
+            "size" : [
+              14.9991,
+              2,
+              15.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_40",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -7.9982
+            ],
+            "size" : [
+              16,
+              2,
+              15.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_41",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -7.9982
+            ],
+            "size" : [
+              16,
+              2,
+              15.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_42",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -7.9982
+            ],
+            "size" : [
+              15.5913,
+              8.4293,
+              15.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_43",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -7.9982
+            ],
+            "size" : [
+              15.5913,
+              8.4285,
+              15.9982
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_44",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              14.9991,
+              2,
+              14.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_45",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              14.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_46",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              7.4273,
+              -8
+            ],
+            "size" : [
+              16,
+              2,
+              14.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_47",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4293,
+              14.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_48",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4285,
+              14.0018
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 0 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -5.4982
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_49",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              16,
+              8.4285,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -5.4982
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_50",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              16,
+              8.4285,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -5.4982
+            ],
+            "size" : [
+              16,
+              4,
+              4
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_51",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              16,
+              8.4285,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              9.2324,
+              8,
+              6.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_52",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4293,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -2.7676,
+              0,
+              -8
+            ],
+            "size" : [
+              10.7676,
+              8,
+              6.5018
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.canopy_stall_53",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7.5913,
+              0,
+              -8
+            ],
+            "size" : [
+              15.5913,
+              8.4285,
+              12.5922
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5 && q.block_state('medieval_furniture:row') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_orange"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_magenta"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_light_blue"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_yellow"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_lime"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_pink"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_gray"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_light_gray"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_cyan"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 9"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_purple"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 10"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_blue"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 11"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_brown"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 12"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_green"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 13"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_red"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 14"
+      },
+      {
+        "components" : {
+          "minecraft:material_instances" : {
+            "*" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_furniture"
+            },
+            "cloth" : {
+              "ambient_occlusion" : 0,
+              "render_method" : "alpha_test_single_sided",
+              "texture" : "medieval_furniture_cloth_black"
+            }
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:color') == 15"
+      }
+    ]
+  }
+}

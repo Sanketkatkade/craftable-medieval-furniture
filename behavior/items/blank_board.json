@@ -1,0 +1,26 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "minecraft:block_placer" : {
+        "block" : "medieval_furniture:blank_board",
+        "replace_block_item" : true
+      },
+      "minecraft:display_name" : {
+        "value" : "item.medieval_furniture:blank_board"
+      },
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "medieval_furniture_blank_board"
+        }
+      },
+      "minecraft:max_stack_size" : 64
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:blank_board",
+      "menu_category" : {
+        "category" : "construction"
+      }
+    }
+  }
+}

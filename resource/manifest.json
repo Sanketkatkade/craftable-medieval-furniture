@@ -1,0 +1,23 @@
+{
+  "format_version" : 2,
+  "header" : {
+    "description" : "Models, textures and names for Craftable Medieval Furniture.",
+    "min_engine_version" : [1, 26, 70],
+    "name" : "Craftable Medieval Furniture",
+    "uuid" : "7a25d9f4-8e13-4b60-95c7-e06f3b1d84a2",
+    "version" : [1, 0, 0]
+  },
+  "metadata" : {
+    "authors" : [
+      "Sanketkatkade"
+    ],
+    "url" : "https://github.com/Sanketkatkade/craftable-medieval-furniture"
+  },
+  "modules" : [
+    {
+      "type" : "resources",
+      "uuid" : "0c6e83b7-a94d-4215-b0f8-16d7c5e92a4b",
+      "version" : [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:notice_board_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:blank_board"
+      },
+      {
+        "item" : "minecraft:paper"
+      },
+      {
+        "item" : "minecraft:paper"
+      },
+      {
+        "item" : "minecraft:paper"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:notice_board"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:blank_board"
+      },
+      {
+        "item" : "minecraft:paper"
+      }
+    ]
+  }
+}

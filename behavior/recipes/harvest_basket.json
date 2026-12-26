@@ -1,0 +1,49 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:harvest_basket_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:empty_crate"
+      },
+      {
+        "item" : "minecraft:carrot"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:pumpkin"
+      },
+      {
+        "item" : "minecraft:beetroot"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:harvest_basket"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:empty_crate"
+      },
+      {
+        "item" : "minecraft:carrot"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:pumpkin"
+      },
+      {
+        "item" : "minecraft:beetroot"
+      }
+    ]
+  }
+}

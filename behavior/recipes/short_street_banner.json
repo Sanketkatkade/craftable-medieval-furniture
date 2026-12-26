@@ -1,0 +1,35 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:short_street_banner_recipe"
+    },
+    "key" : {
+      "S" : {
+        "item" : "minecraft:stick"
+      },
+      "W" : {
+        "item" : "minecraft:white_wool"
+      }
+    },
+    "pattern" : [
+      "SSS",
+      "W  "
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:short_street_banner"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:stick"
+      },
+      {
+        "item" : "minecraft:white_wool"
+      }
+    ]
+  }
+}

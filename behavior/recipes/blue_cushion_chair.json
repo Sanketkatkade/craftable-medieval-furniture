@@ -1,0 +1,31 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:blue_cushion_chair_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:wooden_chair"
+      },
+      {
+        "item" : "minecraft:blue_wool"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:blue_cushion_chair"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:wooden_chair"
+      },
+      {
+        "item" : "minecraft:blue_wool"
+      }
+    ]
+  }
+}

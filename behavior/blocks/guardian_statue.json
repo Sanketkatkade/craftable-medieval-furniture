@@ -1,0 +1,433 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:block" : {
+    "components" : {
+      "medieval_furniture:furniture" : {
+        "columns" : 10,
+        "front" : "north",
+        "parts" : [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            -1,
+            2,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ]
+        ]
+      },
+      "minecraft:collision_box" : {
+        "origin" : [
+          -8,
+          0,
+          0.9833
+        ],
+        "size" : [
+          16,
+          13,
+          6
+        ]
+      },
+      "minecraft:destructible_by_explosion" : false,
+      "minecraft:destructible_by_mining" : {
+        "seconds_to_destroy" : 1.5
+      },
+      "minecraft:destruction_particles" : {
+        "texture" : "medieval_furniture_crumbs_dark"
+      },
+      "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_0",
+      "minecraft:light_dampening" : 0,
+      "minecraft:map_color" : "#4A3526",
+      "minecraft:material_instances" : {
+        "*" : {
+          "ambient_occlusion" : 0,
+          "render_method" : "alpha_test_single_sided",
+          "texture" : "medieval_furniture_guardian"
+        }
+      },
+      "minecraft:movable" : {
+        "movement_type" : "immovable"
+      },
+      "minecraft:selection_box" : {
+        "origin" : [
+          -8,
+          0,
+          -3.9036
+        ],
+        "size" : [
+          16,
+          16,
+          10.8869
+        ]
+      }
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:guardian_statue",
+      "menu_category" : {
+        "category" : "none"
+      },
+      "states" : {
+        "medieval_furniture:part" : [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "traits" : {
+        "minecraft:placement_direction" : {
+          "enabled_states" : [
+            "minecraft:cardinal_direction"
+          ],
+          "y_rotation_offset" : 180
+        }
+      }
+    },
+    "permutations" : [
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'north'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              90,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'west'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              180,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'south'"
+      },
+      {
+        "components" : {
+          "minecraft:transformation" : {
+            "rotation" : [
+              0,
+              -90,
+              0
+            ]
+          }
+        },
+        "condition" : "q.block_state('minecraft:cardinal_direction') == 'east'"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -7,
+              8.7868,
+              -6.06
+            ],
+            "size" : [
+              8,
+              7.2132,
+              12.2565
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_1",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7,
+              8.7868,
+              -6.06
+            ],
+            "size" : [
+              8,
+              7.2132,
+              12.2565
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 1"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -7.8294
+            ],
+            "size" : [
+              16,
+              16,
+              15.8294
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_2",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -7.9218
+            ],
+            "size" : [
+              16,
+              16,
+              15.9218
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 2"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -7,
+              5.9861,
+              -3.2594
+            ],
+            "size" : [
+              8,
+              10.0139,
+              11.2594
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_3",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7,
+              5.9861,
+              -3.2594
+            ],
+            "size" : [
+              8,
+              10.0139,
+              11.2594
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 3"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -1,
+              8.4157,
+              -5.0083
+            ],
+            "size" : [
+              8,
+              7.5843,
+              11.6843
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_4",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -1,
+              8.4157,
+              -5.0083
+            ],
+            "size" : [
+              8,
+              7.5843,
+              11.6843
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 4"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -7,
+              0,
+              -8
+            ],
+            "size" : [
+              8,
+              11.643,
+              7.5968
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_5",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -7,
+              0,
+              -8
+            ],
+            "size" : [
+              8,
+              11.643,
+              7.5968
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 5"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -1,
+              1.2723,
+              -8
+            ],
+            "size" : [
+              8,
+              14.5345,
+              15.9218
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_6",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -1,
+              1.2723,
+              -8
+            ],
+            "size" : [
+              8,
+              14.5345,
+              15.9218
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 6"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : {
+            "origin" : [
+              -8,
+              0,
+              -5.0167
+            ],
+            "size" : [
+              16,
+              16,
+              10
+            ]
+          },
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_7",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -5.0167
+            ],
+            "size" : [
+              16,
+              16,
+              10
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 7"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_8",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              8.0782,
+              -5.7737
+            ],
+            "size" : [
+              16,
+              7.9218,
+              6.1229
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 8"
+      },
+      {
+        "components" : {
+          "minecraft:collision_box" : false,
+          "minecraft:geometry" : "geometry.medieval_furniture.guardian_statue_9",
+          "minecraft:selection_box" : {
+            "origin" : [
+              -8,
+              0,
+              -2.0782
+            ],
+            "size" : [
+              16,
+              8.391,
+              6.1229
+            ]
+          }
+        },
+        "condition" : "q.block_state('medieval_furniture:part') == 9"
+      }
+    ]
+  }
+}

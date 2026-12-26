@@ -1,0 +1,20 @@
+{
+  "format_version" : "1.10.0",
+  "minecraft:client_entity" : {
+    "description" : {
+      "geometry" : {
+        "default" : "geometry.medieval_furniture.seat"
+      },
+      "identifier" : "medieval_furniture:seat",
+      "materials" : {
+        "default" : "entity_alphatest_one_sided"
+      },
+      "render_controllers" : [
+        "controller.render.medieval_furniture"
+      ],
+      "textures" : {
+        "default" : "textures/blocks/medieval_furniture/furniture"
+      }
+    }
+  }
+}

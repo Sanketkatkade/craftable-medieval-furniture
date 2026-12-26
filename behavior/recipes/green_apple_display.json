@@ -1,0 +1,46 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:green_apple_display_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:display_crate"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:lime_dye"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:green_apple_display"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:display_crate"
+      },
+      {
+        "item" : "minecraft:apple"
+      },
+      {
+        "item" : "minecraft:lime_dye"
+      }
+    ]
+  }
+}

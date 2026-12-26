@@ -1,0 +1,223 @@
+{
+  "format_version" : [
+    1,
+    1,
+    0
+  ],
+  "medieval_furniture:apple_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:apple_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:blank_board" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:blue_cushion_chair" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:brown_mushroom_cluster" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:brown_mushroom_giant" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:brown_mushroom_small" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:canopy_stall" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:carrot_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:carrot_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:crowned_pig_statue" : {
+    "sound" : "stone"
+  },
+  "medieval_furniture:cushion_chair" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:display_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:draped_cloth" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:empty_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:four_wheel_cart" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:fresh_carrot_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:fresh_turnip_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:gable_stall" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:green_apple_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:green_apple_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:green_draped_cloth" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:green_pennant_pole" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:green_rug_bench" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:green_runner_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:green_standing_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:green_street_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:green_wall_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:guardian_statue" : {
+    "sound" : "stone"
+  },
+  "medieval_furniture:half_potato_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:harvest_basket" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:large_melon_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:large_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:last_apple_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:last_green_apple_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:last_plum_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:last_pumpkin_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:left_arrow_post" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:left_arrow_sign" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:left_arrow_stand" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:melon_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:melon_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:notice_board" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:pennant_pole" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:plum_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:plum_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:potato_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:potato_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:pumpkin_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:pumpkin_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:red_mushroom_cluster" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:red_mushroom_giant" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:red_mushroom_small" : {
+    "sound" : "grass"
+  },
+  "medieval_furniture:right_arrow_post" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:right_arrow_sign" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:right_arrow_stand" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:rug_bench" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:runner_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:short_street_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:small_cloth_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:small_green_cloth_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:small_table" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:standing_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:street_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:striped_canopy_stall" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:striped_gable_stall" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:turnip_crate" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:turnip_display" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:two_wheel_cart" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:wall_banner" : {
+    "sound" : "cloth"
+  },
+  "medieval_furniture:wooden_bench" : {
+    "sound" : "wood"
+  },
+  "medieval_furniture:wooden_chair" : {
+    "sound" : "wood"
+  }
+}

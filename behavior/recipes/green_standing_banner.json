@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:green_standing_banner_recipe"
+    },
+    "key" : {
+      "S" : {
+        "item" : "minecraft:stick"
+      },
+      "W" : {
+        "item" : "minecraft:green_wool"
+      }
+    },
+    "pattern" : [
+      "WS",
+      "WS",
+      " S"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:green_standing_banner"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:stick"
+      },
+      {
+        "item" : "minecraft:green_wool"
+      }
+    ]
+  }
+}

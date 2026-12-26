@@ -1,0 +1,81 @@
+{
+  "resource_pack_name" : "Craftable Medieval Furniture",
+  "texture_data" : {
+    "medieval_furniture_cloth_black" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_black"
+    },
+    "medieval_furniture_cloth_blue" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_blue"
+    },
+    "medieval_furniture_cloth_brown" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_brown"
+    },
+    "medieval_furniture_cloth_cyan" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_cyan"
+    },
+    "medieval_furniture_cloth_gray" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_gray"
+    },
+    "medieval_furniture_cloth_green" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_green"
+    },
+    "medieval_furniture_cloth_light_blue" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_light_blue"
+    },
+    "medieval_furniture_cloth_light_gray" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_light_gray"
+    },
+    "medieval_furniture_cloth_lime" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_lime"
+    },
+    "medieval_furniture_cloth_magenta" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_magenta"
+    },
+    "medieval_furniture_cloth_orange" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_orange"
+    },
+    "medieval_furniture_cloth_pink" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_pink"
+    },
+    "medieval_furniture_cloth_purple" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_purple"
+    },
+    "medieval_furniture_cloth_red" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_red"
+    },
+    "medieval_furniture_cloth_white" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_white"
+    },
+    "medieval_furniture_cloth_yellow" : {
+      "textures" : "textures/blocks/medieval_furniture/cloth_yellow"
+    },
+    "medieval_furniture_crowned_pig" : {
+      "textures" : "textures/blocks/medieval_furniture/crowned_pig"
+    },
+    "medieval_furniture_crumbs_cloth" : {
+      "textures" : "textures/blocks/medieval_furniture/crumbs_cloth"
+    },
+    "medieval_furniture_crumbs_dark" : {
+      "textures" : "textures/blocks/medieval_furniture/crumbs_dark"
+    },
+    "medieval_furniture_crumbs_light" : {
+      "textures" : "textures/blocks/medieval_furniture/crumbs_light"
+    },
+    "medieval_furniture_crumbs_mushroom" : {
+      "textures" : "textures/blocks/medieval_furniture/crumbs_mushroom"
+    },
+    "medieval_furniture_crumbs_wood" : {
+      "textures" : "textures/blocks/medieval_furniture/crumbs_wood"
+    },
+    "medieval_furniture_furniture" : {
+      "textures" : "textures/blocks/medieval_furniture/furniture"
+    },
+    "medieval_furniture_guardian" : {
+      "textures" : "textures/blocks/medieval_furniture/guardian"
+    },
+    "medieval_furniture_mushroom" : {
+      "textures" : "textures/blocks/medieval_furniture/mushroom"
+    }
+  },
+  "texture_name" : "atlas.terrain"
+}

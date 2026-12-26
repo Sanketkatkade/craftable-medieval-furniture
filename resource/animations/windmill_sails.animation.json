@@ -1,0 +1,25 @@
+{
+  "animations" : {
+    "animation.medieval_furniture.windmill_sails.turn" : {
+      "animation_length" : 20,
+      "bones" : {
+        "body" : {
+          "rotation" : {
+            "0.0" : [
+              0,
+              0,
+              0
+            ],
+            "20.0" : [
+              0,
+              0,
+              -360
+            ]
+          }
+        }
+      },
+      "loop" : true
+    }
+  },
+  "format_version" : "1.8.0"
+}

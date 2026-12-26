@@ -1,0 +1,41 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:right_arrow_post_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:white_dye"
+      },
+      "P" : {
+        "tag" : "minecraft:planks"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      }
+    },
+    "pattern" : [
+      "PPD",
+      " S "
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:right_arrow_post"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:white_dye"
+      },
+      {
+        "tag" : "minecraft:planks"
+      },
+      {
+        "item" : "minecraft:stick"
+      }
+    ]
+  }
+}

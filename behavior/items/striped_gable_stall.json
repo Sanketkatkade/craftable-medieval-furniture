@@ -1,0 +1,26 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "minecraft:block_placer" : {
+        "block" : "medieval_furniture:striped_gable_stall",
+        "replace_block_item" : true
+      },
+      "minecraft:display_name" : {
+        "value" : "item.medieval_furniture:striped_gable_stall"
+      },
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "medieval_furniture_striped_gable_stall"
+        }
+      },
+      "minecraft:max_stack_size" : 64
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:striped_gable_stall",
+      "menu_category" : {
+        "category" : "construction"
+      }
+    }
+  }
+}

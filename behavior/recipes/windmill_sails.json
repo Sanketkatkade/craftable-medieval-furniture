@@ -1,0 +1,42 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:windmill_sails_recipe"
+    },
+    "key" : {
+      "L" : {
+        "tag" : "minecraft:logs"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      },
+      "W" : {
+        "item" : "minecraft:white_wool"
+      }
+    },
+    "pattern" : [
+      "WSW",
+      "SLS",
+      "WSW"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:windmill_sails"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "tag" : "minecraft:logs"
+      },
+      {
+        "item" : "minecraft:stick"
+      },
+      {
+        "item" : "minecraft:white_wool"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:carrot_crate_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:empty_crate"
+      },
+      {
+        "item" : "minecraft:carrot"
+      },
+      {
+        "item" : "minecraft:carrot"
+      },
+      {
+        "item" : "minecraft:carrot"
+      },
+      {
+        "item" : "minecraft:carrot"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:carrot_crate"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:empty_crate"
+      },
+      {
+        "item" : "minecraft:carrot"
+      }
+    ]
+  }
+}

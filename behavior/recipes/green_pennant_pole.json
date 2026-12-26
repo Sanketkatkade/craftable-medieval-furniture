@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:green_pennant_pole_recipe"
+    },
+    "key" : {
+      "S" : {
+        "item" : "minecraft:stick"
+      },
+      "W" : {
+        "item" : "minecraft:green_wool"
+      }
+    },
+    "pattern" : [
+      "SWW",
+      "SW ",
+      "S  "
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:green_pennant_pole"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:stick"
+      },
+      {
+        "item" : "minecraft:green_wool"
+      }
+    ]
+  }
+}

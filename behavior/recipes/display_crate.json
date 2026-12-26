@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:display_crate_recipe"
+    },
+    "key" : {
+      "P" : {
+        "tag" : "minecraft:planks"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      }
+    },
+    "pattern" : [
+      "SP ",
+      "P P",
+      "SPS"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:display_crate"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "tag" : "minecraft:planks"
+      },
+      {
+        "item" : "minecraft:stick"
+      }
+    ]
+  }
+}

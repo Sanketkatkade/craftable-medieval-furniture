@@ -1,0 +1,40 @@
+{
+  "dependencies" : [
+    {
+      "module_name" : "@minecraft/server",
+      "version" : "2.12.0"
+    },
+    {
+      "uuid" : "7a25d9f4-8e13-4b60-95c7-e06f3b1d84a2",
+      "version" : [1, 0, 0]
+    }
+  ],
+  "format_version" : 2,
+  "header" : {
+    "description" : "Craft market stalls, tables, chairs, crates, banners, signs and carts for your medieval village.",
+    "min_engine_version" : [1, 26, 70],
+    "name" : "Craftable Medieval Furniture",
+    "uuid" : "b3f0c6a1-5d27-4e8b-9a64-2c71e0d95f18",
+    "version" : [1, 0, 0]
+  },
+  "metadata" : {
+    "authors" : [
+      "Sanketkatkade"
+    ],
+    "url" : "https://github.com/Sanketkatkade/craftable-medieval-furniture"
+  },
+  "modules" : [
+    {
+      "type" : "data",
+      "uuid" : "4e9a7d52-1c36-4f0a-8b7e-93d5a6120c4f",
+      "version" : [1, 0, 0]
+    },
+    {
+      "entry" : "scripts/index.js",
+      "language" : "javascript",
+      "type" : "script",
+      "uuid" : "d81b5e07-6f4a-4c92-a3d8-57e90b2c6a31",
+      "version" : [1, 0, 0]
+    }
+  ]
+}

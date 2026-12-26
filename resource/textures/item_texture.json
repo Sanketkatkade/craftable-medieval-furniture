@@ -1,0 +1,225 @@
+{
+  "resource_pack_name" : "Craftable Medieval Furniture",
+  "texture_data" : {
+    "medieval_furniture_apple_crate" : {
+      "textures" : "textures/items/medieval_furniture/apple_crate"
+    },
+    "medieval_furniture_apple_display" : {
+      "textures" : "textures/items/medieval_furniture/apple_display"
+    },
+    "medieval_furniture_blank_board" : {
+      "textures" : "textures/items/medieval_furniture/blank_board"
+    },
+    "medieval_furniture_blue_cushion_chair" : {
+      "textures" : "textures/items/medieval_furniture/blue_cushion_chair"
+    },
+    "medieval_furniture_brown_mushroom_cluster" : {
+      "textures" : "textures/items/medieval_furniture/brown_mushroom_cluster"
+    },
+    "medieval_furniture_brown_mushroom_giant" : {
+      "textures" : "textures/items/medieval_furniture/brown_mushroom_giant"
+    },
+    "medieval_furniture_brown_mushroom_small" : {
+      "textures" : "textures/items/medieval_furniture/brown_mushroom_small"
+    },
+    "medieval_furniture_canopy_stall" : {
+      "textures" : "textures/items/medieval_furniture/canopy_stall"
+    },
+    "medieval_furniture_carrot_crate" : {
+      "textures" : "textures/items/medieval_furniture/carrot_crate"
+    },
+    "medieval_furniture_carrot_display" : {
+      "textures" : "textures/items/medieval_furniture/carrot_display"
+    },
+    "medieval_furniture_crowned_pig_statue" : {
+      "textures" : "textures/items/medieval_furniture/crowned_pig_statue"
+    },
+    "medieval_furniture_cushion_chair" : {
+      "textures" : "textures/items/medieval_furniture/cushion_chair"
+    },
+    "medieval_furniture_display_crate" : {
+      "textures" : "textures/items/medieval_furniture/display_crate"
+    },
+    "medieval_furniture_draped_cloth" : {
+      "textures" : "textures/items/medieval_furniture/draped_cloth"
+    },
+    "medieval_furniture_empty_crate" : {
+      "textures" : "textures/items/medieval_furniture/empty_crate"
+    },
+    "medieval_furniture_four_wheel_cart" : {
+      "textures" : "textures/items/medieval_furniture/four_wheel_cart"
+    },
+    "medieval_furniture_fresh_carrot_crate" : {
+      "textures" : "textures/items/medieval_furniture/fresh_carrot_crate"
+    },
+    "medieval_furniture_fresh_turnip_crate" : {
+      "textures" : "textures/items/medieval_furniture/fresh_turnip_crate"
+    },
+    "medieval_furniture_gable_stall" : {
+      "textures" : "textures/items/medieval_furniture/gable_stall"
+    },
+    "medieval_furniture_green_apple_crate" : {
+      "textures" : "textures/items/medieval_furniture/green_apple_crate"
+    },
+    "medieval_furniture_green_apple_display" : {
+      "textures" : "textures/items/medieval_furniture/green_apple_display"
+    },
+    "medieval_furniture_green_draped_cloth" : {
+      "textures" : "textures/items/medieval_furniture/green_draped_cloth"
+    },
+    "medieval_furniture_green_pennant_pole" : {
+      "textures" : "textures/items/medieval_furniture/green_pennant_pole"
+    },
+    "medieval_furniture_green_rug_bench" : {
+      "textures" : "textures/items/medieval_furniture/green_rug_bench"
+    },
+    "medieval_furniture_green_runner_table" : {
+      "textures" : "textures/items/medieval_furniture/green_runner_table"
+    },
+    "medieval_furniture_green_standing_banner" : {
+      "textures" : "textures/items/medieval_furniture/green_standing_banner"
+    },
+    "medieval_furniture_green_street_banner" : {
+      "textures" : "textures/items/medieval_furniture/green_street_banner"
+    },
+    "medieval_furniture_green_wall_banner" : {
+      "textures" : "textures/items/medieval_furniture/green_wall_banner"
+    },
+    "medieval_furniture_guardian_statue" : {
+      "textures" : "textures/items/medieval_furniture/guardian_statue"
+    },
+    "medieval_furniture_half_potato_crate" : {
+      "textures" : "textures/items/medieval_furniture/half_potato_crate"
+    },
+    "medieval_furniture_harvest_basket" : {
+      "textures" : "textures/items/medieval_furniture/harvest_basket"
+    },
+    "medieval_furniture_large_melon_crate" : {
+      "textures" : "textures/items/medieval_furniture/large_melon_crate"
+    },
+    "medieval_furniture_large_table" : {
+      "textures" : "textures/items/medieval_furniture/large_table"
+    },
+    "medieval_furniture_last_apple_crate" : {
+      "textures" : "textures/items/medieval_furniture/last_apple_crate"
+    },
+    "medieval_furniture_last_green_apple_crate" : {
+      "textures" : "textures/items/medieval_furniture/last_green_apple_crate"
+    },
+    "medieval_furniture_last_plum_crate" : {
+      "textures" : "textures/items/medieval_furniture/last_plum_crate"
+    },
+    "medieval_furniture_last_pumpkin_crate" : {
+      "textures" : "textures/items/medieval_furniture/last_pumpkin_crate"
+    },
+    "medieval_furniture_left_arrow_post" : {
+      "textures" : "textures/items/medieval_furniture/left_arrow_post"
+    },
+    "medieval_furniture_left_arrow_sign" : {
+      "textures" : "textures/items/medieval_furniture/left_arrow_sign"
+    },
+    "medieval_furniture_left_arrow_stand" : {
+      "textures" : "textures/items/medieval_furniture/left_arrow_stand"
+    },
+    "medieval_furniture_melon_crate" : {
+      "textures" : "textures/items/medieval_furniture/melon_crate"
+    },
+    "medieval_furniture_melon_display" : {
+      "textures" : "textures/items/medieval_furniture/melon_display"
+    },
+    "medieval_furniture_notice_board" : {
+      "textures" : "textures/items/medieval_furniture/notice_board"
+    },
+    "medieval_furniture_pennant_pole" : {
+      "textures" : "textures/items/medieval_furniture/pennant_pole"
+    },
+    "medieval_furniture_plum_crate" : {
+      "textures" : "textures/items/medieval_furniture/plum_crate"
+    },
+    "medieval_furniture_plum_display" : {
+      "textures" : "textures/items/medieval_furniture/plum_display"
+    },
+    "medieval_furniture_potato_crate" : {
+      "textures" : "textures/items/medieval_furniture/potato_crate"
+    },
+    "medieval_furniture_potato_display" : {
+      "textures" : "textures/items/medieval_furniture/potato_display"
+    },
+    "medieval_furniture_pumpkin_crate" : {
+      "textures" : "textures/items/medieval_furniture/pumpkin_crate"
+    },
+    "medieval_furniture_pumpkin_display" : {
+      "textures" : "textures/items/medieval_furniture/pumpkin_display"
+    },
+    "medieval_furniture_red_mushroom_cluster" : {
+      "textures" : "textures/items/medieval_furniture/red_mushroom_cluster"
+    },
+    "medieval_furniture_red_mushroom_giant" : {
+      "textures" : "textures/items/medieval_furniture/red_mushroom_giant"
+    },
+    "medieval_furniture_red_mushroom_small" : {
+      "textures" : "textures/items/medieval_furniture/red_mushroom_small"
+    },
+    "medieval_furniture_right_arrow_post" : {
+      "textures" : "textures/items/medieval_furniture/right_arrow_post"
+    },
+    "medieval_furniture_right_arrow_sign" : {
+      "textures" : "textures/items/medieval_furniture/right_arrow_sign"
+    },
+    "medieval_furniture_right_arrow_stand" : {
+      "textures" : "textures/items/medieval_furniture/right_arrow_stand"
+    },
+    "medieval_furniture_rug_bench" : {
+      "textures" : "textures/items/medieval_furniture/rug_bench"
+    },
+    "medieval_furniture_runner_table" : {
+      "textures" : "textures/items/medieval_furniture/runner_table"
+    },
+    "medieval_furniture_short_street_banner" : {
+      "textures" : "textures/items/medieval_furniture/short_street_banner"
+    },
+    "medieval_furniture_small_cloth_table" : {
+      "textures" : "textures/items/medieval_furniture/small_cloth_table"
+    },
+    "medieval_furniture_small_green_cloth_table" : {
+      "textures" : "textures/items/medieval_furniture/small_green_cloth_table"
+    },
+    "medieval_furniture_small_table" : {
+      "textures" : "textures/items/medieval_furniture/small_table"
+    },
+    "medieval_furniture_standing_banner" : {
+      "textures" : "textures/items/medieval_furniture/standing_banner"
+    },
+    "medieval_furniture_street_banner" : {
+      "textures" : "textures/items/medieval_furniture/street_banner"
+    },
+    "medieval_furniture_striped_canopy_stall" : {
+      "textures" : "textures/items/medieval_furniture/striped_canopy_stall"
+    },
+    "medieval_furniture_striped_gable_stall" : {
+      "textures" : "textures/items/medieval_furniture/striped_gable_stall"
+    },
+    "medieval_furniture_turnip_crate" : {
+      "textures" : "textures/items/medieval_furniture/turnip_crate"
+    },
+    "medieval_furniture_turnip_display" : {
+      "textures" : "textures/items/medieval_furniture/turnip_display"
+    },
+    "medieval_furniture_two_wheel_cart" : {
+      "textures" : "textures/items/medieval_furniture/two_wheel_cart"
+    },
+    "medieval_furniture_wall_banner" : {
+      "textures" : "textures/items/medieval_furniture/wall_banner"
+    },
+    "medieval_furniture_windmill_sails" : {
+      "textures" : "textures/items/medieval_furniture/windmill_sails"
+    },
+    "medieval_furniture_wooden_bench" : {
+      "textures" : "textures/items/medieval_furniture/wooden_bench"
+    },
+    "medieval_furniture_wooden_chair" : {
+      "textures" : "textures/items/medieval_furniture/wooden_chair"
+    }
+  },
+  "texture_name" : "atlas.items"
+}

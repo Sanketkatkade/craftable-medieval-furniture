@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:crowned_pig_statue_recipe"
+    },
+    "key" : {
+      "N" : {
+        "item" : "minecraft:gold_nugget"
+      },
+      "T" : {
+        "item" : "minecraft:sandstone"
+      }
+    },
+    "pattern" : [
+      " N ",
+      "TTT",
+      "T T"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:crowned_pig_statue"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:gold_nugget"
+      },
+      {
+        "item" : "minecraft:sandstone"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:left_arrow_stand_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:white_dye"
+      },
+      "P" : {
+        "tag" : "minecraft:planks"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      }
+    },
+    "pattern" : [
+      "PPP",
+      "PPD",
+      "S S"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:left_arrow_stand"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:white_dye"
+      },
+      {
+        "tag" : "minecraft:planks"
+      },
+      {
+        "item" : "minecraft:stick"
+      }
+    ]
+  }
+}

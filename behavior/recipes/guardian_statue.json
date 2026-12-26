@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:guardian_statue_recipe"
+    },
+    "key" : {
+      "A" : {
+        "item" : "minecraft:amethyst_shard"
+      },
+      "D" : {
+        "item" : "minecraft:cobbled_deepslate"
+      }
+    },
+    "pattern" : [
+      " D ",
+      "DAD",
+      "D D"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:guardian_statue"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:amethyst_shard"
+      },
+      {
+        "item" : "minecraft:cobbled_deepslate"
+      }
+    ]
+  }
+}

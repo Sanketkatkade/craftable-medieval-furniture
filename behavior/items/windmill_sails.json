@@ -1,0 +1,23 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "medieval_furniture:place_sails" : {},
+      "minecraft:display_name" : {
+        "value" : "item.medieval_furniture:windmill_sails"
+      },
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "medieval_furniture_windmill_sails"
+        }
+      },
+      "minecraft:max_stack_size" : 16
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:windmill_sails",
+      "menu_category" : {
+        "category" : "construction"
+      }
+    }
+  }
+}

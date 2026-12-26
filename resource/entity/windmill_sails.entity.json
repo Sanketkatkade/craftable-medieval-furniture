@@ -1,0 +1,28 @@
+{
+  "format_version" : "1.10.0",
+  "minecraft:client_entity" : {
+    "description" : {
+      "animations" : {
+        "turn" : "animation.medieval_furniture.windmill_sails.turn"
+      },
+      "geometry" : {
+        "default" : "geometry.medieval_furniture.windmill_sails"
+      },
+      "identifier" : "medieval_furniture:windmill_sails",
+      "materials" : {
+        "default" : "entity_alphatest_one_sided"
+      },
+      "render_controllers" : [
+        "controller.render.medieval_furniture"
+      ],
+      "scripts" : {
+        "animate" : [
+          "turn"
+        ]
+      },
+      "textures" : {
+        "default" : "textures/blocks/medieval_furniture/furniture"
+      }
+    }
+  }
+}

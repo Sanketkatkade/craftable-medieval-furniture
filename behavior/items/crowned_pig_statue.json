@@ -1,0 +1,26 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "minecraft:block_placer" : {
+        "block" : "medieval_furniture:crowned_pig_statue",
+        "replace_block_item" : true
+      },
+      "minecraft:display_name" : {
+        "value" : "item.medieval_furniture:crowned_pig_statue"
+      },
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "medieval_furniture_crowned_pig_statue"
+        }
+      },
+      "minecraft:max_stack_size" : 64
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:crowned_pig_statue",
+      "menu_category" : {
+        "category" : "construction"
+      }
+    }
+  }
+}

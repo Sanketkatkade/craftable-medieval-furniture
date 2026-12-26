@@ -1,0 +1,36 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:wooden_chair_recipe"
+    },
+    "key" : {
+      "P" : {
+        "tag" : "minecraft:planks"
+      },
+      "S" : {
+        "item" : "minecraft:stick"
+      }
+    },
+    "pattern" : [
+      "S  ",
+      "PPP",
+      "S S"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:wooden_chair"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "tag" : "minecraft:planks"
+      },
+      {
+        "item" : "minecraft:stick"
+      }
+    ]
+  }
+}

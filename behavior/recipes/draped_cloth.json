@@ -1,0 +1,29 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "medieval_furniture:draped_cloth_recipe"
+    },
+    "key" : {
+      "W" : {
+        "item" : "minecraft:white_wool"
+      }
+    },
+    "pattern" : [
+      " W ",
+      "W W"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:draped_cloth"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:white_wool"
+      }
+    ]
+  }
+}

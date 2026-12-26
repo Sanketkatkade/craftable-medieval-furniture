@@ -1,0 +1,31 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shapeless" : {
+    "description" : {
+      "identifier" : "medieval_furniture:rug_bench_recipe"
+    },
+    "ingredients" : [
+      {
+        "item" : "medieval_furniture:wooden_bench"
+      },
+      {
+        "item" : "minecraft:white_carpet"
+      }
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "medieval_furniture:rug_bench"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "medieval_furniture:wooden_bench"
+      },
+      {
+        "item" : "minecraft:white_carpet"
+      }
+    ]
+  }
+}

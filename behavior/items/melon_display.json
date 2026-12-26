@@ -1,0 +1,26 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "minecraft:block_placer" : {
+        "block" : "medieval_furniture:melon_display",
+        "replace_block_item" : true
+      },
+      "minecraft:display_name" : {
+        "value" : "item.medieval_furniture:melon_display"
+      },
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "medieval_furniture_melon_display"
+        }
+      },
+      "minecraft:max_stack_size" : 64
+    },
+    "description" : {
+      "identifier" : "medieval_furniture:melon_display",
+      "menu_category" : {
+        "category" : "construction"
+      }
+    }
+  }
+}
